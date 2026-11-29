@@ -514,3 +514,24 @@ background-size: cover !important;
 background-position: left center !important;
 background-repeat: no-repeat !important;
 }
+@media (max-width: 600px) {
+
+  .hero {
+    min-height: 55svh !important;
+    padding: 30px 20px !important;
+    box-sizing: border-box;
+  }
+
+  .service-icons {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px 10px !important;
+    padding: 20px 12px;
+  }
+
+  .service-icons li {
+    text-align: center;
+    min-width: 0;
+  }
+
+}
